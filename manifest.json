@@ -1,10 +1,10 @@
 {
-  "id": "obsidian-memos",
-  "name": "Obsidian Memos",
-  "description": "A plugin for capturing ideas in Obsidian",
-  "version": "1.9.7",
-  "author": "Boninall",
-  "authorUrl": "https://github.com/Quorafind/",
+  "id": "mymemos",
+  "name": "myMemos",
+  "description": "A lightweight memo and daily capture plugin for Obsidian.",
+  "version": "0.1.0",
+  "author": "LiuMaoDou",
+  "authorUrl": "https://github.com/LiuMaoDou",
   "isDesktopOnly": false,
-  "minAppVersion": "0.14.0"
+  "minAppVersion": "1.13.1"
 }
