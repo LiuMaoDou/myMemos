@@ -10,24 +10,40 @@ export default {
   year: '年',
   month: '月',
   'Basic Options': '基础选项',
+  'Basic Capture': '基础记录',
+  'Display and Behavior': '显示与行为',
+  'Storage and Files': '存储与文件',
+  Advanced: '高级',
+  Mobile: '移动端',
+  Sharing: '分享',
   'User name in Memos': '在 Memos 中显示的用户名',
+  'This name appears in the myMemos header and shared memo images.': '该名称会显示在 myMemos 顶部和分享图片中。',
   "Set your user name here. 'Memos 😏' By default": "在这里设置你喜欢的用户名。 默认为 'Memos 😏'",
   'Insert after heading': '在指定标题后插入 Memo',
+  'New memos will be inserted below this heading in your daily note.':
+    '新的 Memo 会写入日记中该标题下方。',
   'You should set the same heading below if you want to insert and process memos below the same heading.':
     '你如果想要插入标题的同时显示对应标题下的 Memo，你必须保证当前设置与下方的解析设置是一致的。当为空时插入到文末',
   'Process Memos below': '解析指定标题后的 Memo',
+  'Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.':
+    'myMemos 只显示该标题下的 Memo。留空则解析整篇笔记。',
   'Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.':
     '只有在设置的标题后的 Memo 才会被解析。当为空时解析全文的 Memo',
   'Save Memo button label': '保存按钮上的文本',
+  'Text shown on the button that saves a memo.': '保存 Memo 按钮上显示的文字。',
   "The text shown on the save Memo button in the UI. 'NOTEIT' by default.": "在保存按钮上展示的文本。默认为 'NOTEIT'",
   'Focus on editor when open memos': '自动聚焦到 Memos 输入框',
+  'Automatically focus the memo editor when the myMemos view opens.': '打开 myMemos 视图时自动聚焦输入框。',
   'Focus on editor when open memos. Focus by default.': '当打开 Memos 的时候自动聚焦到 Memos 输入框。默认开启',
   'Open daily memos with open memos': '打开每日 Memo 的时候打开 Memos 界面',
+  'Open the daily memo context when opening the main myMemos view.': '打开主 myMemos 视图时同时打开每日 Memo 上下文。',
   'Open daily memos with open memos. Open by default.': '打开每日 Memo 的时候打开 Memos 界面。默认开启',
   'Open Memos when obsidian opens': '当开启 Obsidian 的时候自动打开 Memos',
+  'Open the myMemos view automatically after Obsidian starts.': 'Obsidian 启动后自动打开 myMemos 视图。',
   'When enable this, Memos will open when Obsidian opens. False by default.':
     '当开启该选项, Memos 会在 Obsidian 打开时自动打开。默认不开启。',
   'Hide done tasks in Memo list': '在 memo 列表中隐藏已完成 memo',
+  'Hide completed task memos from the memo list.': '在 Memo 列表中隐藏已完成的任务 Memo。',
   'Hide all done tasks in Memo list. Show done tasks by default.': '在 memo 列表中隐藏已完成 memo。默认不开启',
   'Advanced Options': '进阶选项',
   'UI language for date': '针对日期展示的语言界面',
@@ -66,10 +82,14 @@ export default {
   'If you like this plugin, consider donating to support continued development:':
     '如果你喜欢这个插件，而且也希望给我买鸡腿，那么可以考虑 Github 页面右边的 Sponsor~',
   'File Name of Recycle Bin': '回收站的文件名',
+  'File name used to store deleted memos, without the .md extension.': '用于保存已删除 Memo 的文件名，不包含 .md 后缀。',
   "Set the filename for recycle bin. 'delete' By default": "给回收站设置一个文件名。默认为'delete'",
   'File Name of Query File': '检索文件的文件名',
+  'File name used to store memo queries, without the .md extension.': '用于保存 Memo 检索式的文件名，不包含 .md 后缀。',
   "Set the filename for query file. 'query' By default": "设置存放检索式的文件的文件名。默认为'query'",
   'Use Tags In Vault': '使用在库内的所有标签',
+  'Use all vault tags for suggestions instead of only tags found in memos.':
+    '使用整个库中的标签作为建议，而不仅限于 Memo 中出现的标签。',
   'Use tags in vault rather than only in Memos. False by default.': '使用在库内的而不是 Memos 内的标签。默认关闭',
   "Don't support web image yet, please input image path in vault": '暂不支持网络图片，请使用本地图片',
   'Ready to convert image into background': '正在将图片转换为背景图',
@@ -171,6 +191,7 @@ export default {
   'Failed to fetch deleted memos: ': '无法获取已删除的 Memos ：',
   'RESTORE SUCCEED': '成功恢复 Memo',
   'Save Memo button icon': '保存按钮上的图标',
+  'Icon shown next to the save memo button label.': '显示在保存按钮文字旁边的图标。',
   'The icon shown on the save Memo button in the UI.': '你可以设置保存按钮上的图标',
   'Fetch Memos From Particular Notes': '从指定的文件中获取 Memos',
   'You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. "#memo" by default':
@@ -185,10 +206,14 @@ export default {
   'Please check your daily note plugin OR periodic notes plugin settings':
     '请检查你的日记插件和/或 Periodic Notes 插件的设置',
   "Use Which Plugin's Default Configuration": '使用哪个插件的默认日记配置',
+  'Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.':
+    '选择 myMemos 从日记插件还是 Periodic Notes 读取日记文件路径设置。',
   "Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.":
     'Memos 采用指定插件的默认配置来获取 Memos。默认为日记插件。',
   Daily: '日记插件',
   'Always Show Leaf Sidebar on PC': '在 PC 上总是展示左侧栏',
+  'Keep the myMemos left sidebar visible on desktop even in narrow panes.':
+    '在桌面端即使面板较窄，也保持 myMemos 左侧栏可见。',
   'Show left sidebar on PC even when the leaf width is less than 875px. False by default.':
     '在 PC 上即使页面宽度小于 875px 时都展示左侧栏。默认为关闭',
   "You didn't set format for daily notes in both periodic-notes and daily-notes plugins.":

@@ -25,26 +25,46 @@ export default {
   year: null,
   month: null,
   'Basic Options': 'Basic Options',
+  'Basic Capture': 'Basic Capture',
+  'Display and Behavior': 'Display and Behavior',
+  'Storage and Files': 'Storage and Files',
+  Advanced: 'Advanced',
+  Mobile: 'Mobile',
+  Sharing: 'Sharing',
   'User name in Memos': 'User name in Memos',
+  'This name appears in the myMemos header and shared memo images.':
+    'This name appears in the myMemos header and shared memo images.',
   "Set your user name here. 'Memos 😏' By default": "Set your user name here. 'Memos 😏' By default",
   'Insert after heading': 'Insert after heading',
+  'New memos will be inserted below this heading in your daily note.':
+    'New memos will be inserted below this heading in your daily note.',
   'You should set the same heading below if you want to insert and process memos below the same heading.':
     'You should set the same heading below if you want to insert and process memos below the same heading.',
   'Allows admonitions to be created using ': 'Allows admonitions to be created using ',
   'Process Memos below': 'Process Memos below',
+  'Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.':
+    'Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.',
   'Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.':
     'Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.',
   'Save Memo button label': 'Save Memo button label',
+  'Text shown on the button that saves a memo.': 'Text shown on the button that saves a memo.',
   "The text shown on the save Memo button in the UI. 'NOTEIT' by default.":
     "The text shown on the save Memo button in the UI. 'NOTEIT' by default.",
   'Focus on editor when open memos': 'Focus on editor when open memos',
+  'Automatically focus the memo editor when the myMemos view opens.':
+    'Automatically focus the memo editor when the myMemos view opens.',
   'Focus on editor when open memos. Focus by default.': 'Focus on editor when open memos. Focus by default.',
   'Open daily memos with open memos': 'Open daily memos with open memos',
+  'Open the daily memo context when opening the main myMemos view.':
+    'Open the daily memo context when opening the main myMemos view.',
   'Open daily memos with open memos. Open by default.': 'Open daily memos with open memos. Open by default.',
   'Open Memos when obsidian opens': 'Open Memos when obsidian opens',
+  'Open the myMemos view automatically after Obsidian starts.':
+    'Open the myMemos view automatically after Obsidian starts.',
   'When enable this, Memos will open when Obsidian opens. False by default.':
     'When enable this, Memos will open when Obsidian opens. False by default.',
   'Hide done tasks in Memo list': 'Hide done tasks in Memo list',
+  'Hide completed task memos from the memo list.': 'Hide completed task memos from the memo list.',
   'Hide all done tasks in Memo list. Show done tasks by default.':
     'Hide all done tasks in Memo list. Show done tasks by default.',
   'Advanced Options': 'Advanced Options',
@@ -90,6 +110,8 @@ export default {
   'File Name of Query File': 'File Name of Query File',
   "Set the filename for query file. 'query' By default": "Set the filename for query file. 'query' By default",
   'Use Tags In Vault': 'Use Tags In Vault',
+  'Use all vault tags for suggestions instead of only tags found in memos.':
+    'Use all vault tags for suggestions instead of only tags found in memos.',
   'Use tags in vault rather than only in Memos. False by default.':
     'Use tags in vault rather than only in Memos. False by default.',
   'Ready to convert image into background': 'Ready to convert image into background',
@@ -162,8 +184,12 @@ export default {
     'Set background image in light theme. Set something like "Daily/one.png"',
   'Set default memo composition, you should use {TIME} as "HH:mm" and {CONTENT} as content. "{TIME} {CONTENT}" by default':
     'Set default memo composition, you should use {TIME} as "HH:mm" and {CONTENT} as content. "{TIME} {CONTENT}" by default',
+  'Controls how a saved memo line is written. Use {TIME} for HH:mm and {CONTENT} for the memo text.':
+    'Controls how a saved memo line is written. Use {TIME} for HH:mm and {CONTENT} for the memo text.',
   'Default Memo Composition': 'Default Memo Composition',
   'Show Tasks Label': 'Show Tasks Label',
+  'Show a task label next to memo time text for task memos.':
+    'Show a task label next to memo time text for task memos.',
   'Show tasks label near the time text. False by default': 'Show tasks label near the time text. False by default',
   'Please Open Memos First': 'Please Open Memos First',
   DATE: 'DATE',
@@ -171,6 +197,7 @@ export default {
   BEFORE: 'BEFORE',
   AFTER: 'AFTER',
   'Allow Comments On Memos': 'Allow Comments On Memos',
+  'Enable comment actions on memo cards.': 'Enable comment actions on memo cards.',
   'You can comment on memos. False by default': 'You can comment on memos. False by default',
   Import: 'Import',
   'TITLE CANNOT BE NULL!': 'TITLE CANNOT BE NULL!',
@@ -178,6 +205,8 @@ export default {
   'Comments In Original DailyNotes/Notes': 'Comments In Original DailyNotes/Notes',
   'You should install Dataview Plugin ver 0.5.9 or later to use this feature.':
     'You should install Dataview Plugin ver 0.5.9 or later to use this feature.',
+  'Store comments in the original daily note or source note. Requires Dataview 0.5.9 or later.':
+    'Store comments in the original daily note or source note. Requires Dataview 0.5.9 or later.',
   'Open Memos Successfully': 'Open Memos Successfully',
   'Fetch Error': '😭 Fetch Error',
   'Copied to clipboard Successfully': 'Copied to clipboard Successfully',
@@ -193,26 +222,63 @@ export default {
   'Failed to fetch deleted memos: ': 'Failed to fetch deleted memos: ',
   'RESTORE SUCCEED': 'RESTORE SUCCEED',
   'Save Memo button icon': 'Save Memo button icon',
+  'Icon shown next to the save memo button label.': 'Icon shown next to the save memo button label.',
   'The icon shown on the save Memo button in the UI.': 'The icon shown on the save Memo button in the UI.',
   'Fetch Memos From Particular Notes': 'Fetch Memos From Particular Notes',
+  'Dataview query used to find non-daily notes whose memo entries should appear in myMemos.':
+    'Dataview query used to find non-daily notes whose memo entries should appear in myMemos.',
   'You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. "#memo" by default':
     'You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. "#memo" by default',
   'Allow Memos to Fetch Memo from Notes': 'Allow Memos to Fetch Memo from Notes',
+  'Also collect memos from normal notes that match the fetch query.':
+    'Also collect memos from normal notes that match the fetch query.',
   'Use Memos to manage all memos in your notes, not only in daily notes. False by default':
     'Use Memos to manage all memos in your notes, not only in daily notes. False by default',
   'Always Show Memo Comments': 'Always Show Memo Comments',
+  'Show memo comments directly on memo cards instead of hiding them behind the comment action.':
+    'Show memo comments directly on memo cards instead of hiding them behind the comment action.',
   'Always show memo comments on memos. False by default': 'Always show memo comments on memos. False by default',
   "You didn't set folder for daily notes in both periodic-notes and daily-notes plugins.":
     "You didn't set folder for daily notes in both periodic-notes and daily-notes plugins.",
   'Please check your daily note plugin OR periodic notes plugin settings':
     'Please check your daily note plugin OR periodic notes plugin settings',
   "Use Which Plugin's Default Configuration": "Use Which Plugin's Default Configuration",
+  'Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.':
+    'Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.',
   "Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.":
     "Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.",
   Daily: 'Daily',
   'Always Show Leaf Sidebar on PC': 'Always Show Leaf Sidebar on PC',
+  'Keep the myMemos left sidebar visible on desktop even in narrow panes.':
+    'Keep the myMemos left sidebar visible on desktop even in narrow panes.',
   'Show left sidebar on PC even when the leaf width is less than 875px. False by default.':
     'Show left sidebar on PC even when the leaf width is less than 875px. False by default.',
+  'Choose whether new memos are saved as list items or task items by default.':
+    'Choose whether new memos are saved as list items or task items by default.',
+  'Choose the date link format inserted when using @ in the memo editor.':
+    'Choose the date link format inserted when using @ in the memo editor.',
+  'Include memo times when copying memo results.': 'Include memo times when copying memo results.',
+  'Include daily note dates when copying memo results.': 'Include daily note dates when copying memo results.',
+  'Add a blank line between different dates when copied results include dates.':
+    'Add a blank line between different dates when copied results include dates.',
+  'File name used to store deleted memos, without the .md extension.':
+    'File name used to store deleted memos, without the .md extension.',
+  'File name used to store memo queries, without the .md extension.':
+    'File name used to store memo queries, without the .md extension.',
+  'Vault path for the shared-image background used in light theme.':
+    'Vault path for the shared-image background used in light theme.',
+  'Vault path for the shared-image background used in dark theme.':
+    'Vault path for the shared-image background used in dark theme.',
+  'Choose whether the memo editor appears at the top or bottom on mobile.':
+    'Choose whether the memo editor appears at the top or bottom on mobile.',
+  'Show a floating button to open the editor when the mobile editor is placed at the bottom.':
+    'Show a floating button to open the editor when the mobile editor is placed at the bottom.',
+  'Save generated shared memo images to a vault folder on mobile.':
+    'Save generated shared memo images to a vault folder on mobile.',
+  'Left footer template for shared memo images. Supports {MemosNum} and {UsedDay}.':
+    'Left footer template for shared memo images. Supports {MemosNum} and {UsedDay}.',
+  'Right footer template for shared memo images. Supports {UserName}.':
+    'Right footer template for shared memo images. Supports {UserName}.',
   "You didn't set format for daily notes in both periodic-notes and daily-notes plugins.":
     "You didn't set format for daily notes in both periodic-notes and daily-notes plugins.",
 };

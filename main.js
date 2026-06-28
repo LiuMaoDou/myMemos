@@ -24910,22 +24910,36 @@ var en_default = {
 	year: null,
 	month: null,
 	"Basic Options": "Basic Options",
+	"Basic Capture": "Basic Capture",
+	"Display and Behavior": "Display and Behavior",
+	"Storage and Files": "Storage and Files",
+	Advanced: "Advanced",
+	Mobile: "Mobile",
+	Sharing: "Sharing",
 	"User name in Memos": "User name in Memos",
+	"This name appears in the myMemos header and shared memo images.": "This name appears in the myMemos header and shared memo images.",
 	"Set your user name here. 'Memos 😏' By default": "Set your user name here. 'Memos 😏' By default",
 	"Insert after heading": "Insert after heading",
+	"New memos will be inserted below this heading in your daily note.": "New memos will be inserted below this heading in your daily note.",
 	"You should set the same heading below if you want to insert and process memos below the same heading.": "You should set the same heading below if you want to insert and process memos below the same heading.",
 	"Allows admonitions to be created using ": "Allows admonitions to be created using ",
 	"Process Memos below": "Process Memos below",
+	"Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.": "Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.",
 	"Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.": "Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.",
 	"Save Memo button label": "Save Memo button label",
+	"Text shown on the button that saves a memo.": "Text shown on the button that saves a memo.",
 	"The text shown on the save Memo button in the UI. 'NOTEIT' by default.": "The text shown on the save Memo button in the UI. 'NOTEIT' by default.",
 	"Focus on editor when open memos": "Focus on editor when open memos",
+	"Automatically focus the memo editor when the myMemos view opens.": "Automatically focus the memo editor when the myMemos view opens.",
 	"Focus on editor when open memos. Focus by default.": "Focus on editor when open memos. Focus by default.",
 	"Open daily memos with open memos": "Open daily memos with open memos",
+	"Open the daily memo context when opening the main myMemos view.": "Open the daily memo context when opening the main myMemos view.",
 	"Open daily memos with open memos. Open by default.": "Open daily memos with open memos. Open by default.",
 	"Open Memos when obsidian opens": "Open Memos when obsidian opens",
+	"Open the myMemos view automatically after Obsidian starts.": "Open the myMemos view automatically after Obsidian starts.",
 	"When enable this, Memos will open when Obsidian opens. False by default.": "When enable this, Memos will open when Obsidian opens. False by default.",
 	"Hide done tasks in Memo list": "Hide done tasks in Memo list",
+	"Hide completed task memos from the memo list.": "Hide completed task memos from the memo list.",
 	"Hide all done tasks in Memo list. Show done tasks by default.": "Hide all done tasks in Memo list. Show done tasks by default.",
 	"Advanced Options": "Advanced Options",
 	"UI language for date": "UI language for date",
@@ -24959,6 +24973,7 @@ var en_default = {
 	"File Name of Query File": "File Name of Query File",
 	"Set the filename for query file. 'query' By default": "Set the filename for query file. 'query' By default",
 	"Use Tags In Vault": "Use Tags In Vault",
+	"Use all vault tags for suggestions instead of only tags found in memos.": "Use all vault tags for suggestions instead of only tags found in memos.",
 	"Use tags in vault rather than only in Memos. False by default.": "Use tags in vault rather than only in Memos. False by default.",
 	"Ready to convert image into background": "Ready to convert image into background",
 	List: "List",
@@ -25026,8 +25041,10 @@ var en_default = {
 	"Set background image in dark theme. Set something like \"Daily/one.png\"": "Set background image in dark theme. Set something like \"Daily/one.png\"",
 	"Set background image in light theme. Set something like \"Daily/one.png\"": "Set background image in light theme. Set something like \"Daily/one.png\"",
 	"Set default memo composition, you should use {TIME} as \"HH:mm\" and {CONTENT} as content. \"{TIME} {CONTENT}\" by default": "Set default memo composition, you should use {TIME} as \"HH:mm\" and {CONTENT} as content. \"{TIME} {CONTENT}\" by default",
+	"Controls how a saved memo line is written. Use {TIME} for HH:mm and {CONTENT} for the memo text.": "Controls how a saved memo line is written. Use {TIME} for HH:mm and {CONTENT} for the memo text.",
 	"Default Memo Composition": "Default Memo Composition",
 	"Show Tasks Label": "Show Tasks Label",
+	"Show a task label next to memo time text for task memos.": "Show a task label next to memo time text for task memos.",
 	"Show tasks label near the time text. False by default": "Show tasks label near the time text. False by default",
 	"Please Open Memos First": "Please Open Memos First",
 	DATE: "DATE",
@@ -25035,12 +25052,14 @@ var en_default = {
 	BEFORE: "BEFORE",
 	AFTER: "AFTER",
 	"Allow Comments On Memos": "Allow Comments On Memos",
+	"Enable comment actions on memo cards.": "Enable comment actions on memo cards.",
 	"You can comment on memos. False by default": "You can comment on memos. False by default",
 	Import: "Import",
 	"TITLE CANNOT BE NULL!": "TITLE CANNOT BE NULL!",
 	"FILTER CANNOT BE NULL!": "FILTER CANNOT BE NULL!",
 	"Comments In Original DailyNotes/Notes": "Comments In Original DailyNotes/Notes",
 	"You should install Dataview Plugin ver 0.5.9 or later to use this feature.": "You should install Dataview Plugin ver 0.5.9 or later to use this feature.",
+	"Store comments in the original daily note or source note. Requires Dataview 0.5.9 or later.": "Store comments in the original daily note or source note. Requires Dataview 0.5.9 or later.",
 	"Open Memos Successfully": "Open Memos Successfully",
 	"Fetch Error": "😭 Fetch Error",
 	"Copied to clipboard Successfully": "Copied to clipboard Successfully",
@@ -25055,20 +25074,40 @@ var en_default = {
 	"Failed to fetch deleted memos: ": "Failed to fetch deleted memos: ",
 	"RESTORE SUCCEED": "RESTORE SUCCEED",
 	"Save Memo button icon": "Save Memo button icon",
+	"Icon shown next to the save memo button label.": "Icon shown next to the save memo button label.",
 	"The icon shown on the save Memo button in the UI.": "The icon shown on the save Memo button in the UI.",
 	"Fetch Memos From Particular Notes": "Fetch Memos From Particular Notes",
+	"Dataview query used to find non-daily notes whose memo entries should appear in myMemos.": "Dataview query used to find non-daily notes whose memo entries should appear in myMemos.",
 	"You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. \"#memo\" by default": "You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. \"#memo\" by default",
 	"Allow Memos to Fetch Memo from Notes": "Allow Memos to Fetch Memo from Notes",
+	"Also collect memos from normal notes that match the fetch query.": "Also collect memos from normal notes that match the fetch query.",
 	"Use Memos to manage all memos in your notes, not only in daily notes. False by default": "Use Memos to manage all memos in your notes, not only in daily notes. False by default",
 	"Always Show Memo Comments": "Always Show Memo Comments",
+	"Show memo comments directly on memo cards instead of hiding them behind the comment action.": "Show memo comments directly on memo cards instead of hiding them behind the comment action.",
 	"Always show memo comments on memos. False by default": "Always show memo comments on memos. False by default",
 	"You didn't set folder for daily notes in both periodic-notes and daily-notes plugins.": "You didn't set folder for daily notes in both periodic-notes and daily-notes plugins.",
 	"Please check your daily note plugin OR periodic notes plugin settings": "Please check your daily note plugin OR periodic notes plugin settings",
 	"Use Which Plugin's Default Configuration": "Use Which Plugin's Default Configuration",
+	"Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.": "Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.",
 	"Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.": "Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.",
 	Daily: "Daily",
 	"Always Show Leaf Sidebar on PC": "Always Show Leaf Sidebar on PC",
+	"Keep the myMemos left sidebar visible on desktop even in narrow panes.": "Keep the myMemos left sidebar visible on desktop even in narrow panes.",
 	"Show left sidebar on PC even when the leaf width is less than 875px. False by default.": "Show left sidebar on PC even when the leaf width is less than 875px. False by default.",
+	"Choose whether new memos are saved as list items or task items by default.": "Choose whether new memos are saved as list items or task items by default.",
+	"Choose the date link format inserted when using @ in the memo editor.": "Choose the date link format inserted when using @ in the memo editor.",
+	"Include memo times when copying memo results.": "Include memo times when copying memo results.",
+	"Include daily note dates when copying memo results.": "Include daily note dates when copying memo results.",
+	"Add a blank line between different dates when copied results include dates.": "Add a blank line between different dates when copied results include dates.",
+	"File name used to store deleted memos, without the .md extension.": "File name used to store deleted memos, without the .md extension.",
+	"File name used to store memo queries, without the .md extension.": "File name used to store memo queries, without the .md extension.",
+	"Vault path for the shared-image background used in light theme.": "Vault path for the shared-image background used in light theme.",
+	"Vault path for the shared-image background used in dark theme.": "Vault path for the shared-image background used in dark theme.",
+	"Choose whether the memo editor appears at the top or bottom on mobile.": "Choose whether the memo editor appears at the top or bottom on mobile.",
+	"Show a floating button to open the editor when the mobile editor is placed at the bottom.": "Show a floating button to open the editor when the mobile editor is placed at the bottom.",
+	"Save generated shared memo images to a vault folder on mobile.": "Save generated shared memo images to a vault folder on mobile.",
+	"Left footer template for shared memo images. Supports {MemosNum} and {UsedDay}.": "Left footer template for shared memo images. Supports {MemosNum} and {UsedDay}.",
+	"Right footer template for shared memo images. Supports {UserName}.": "Right footer template for shared memo images. Supports {UserName}.",
 	"You didn't set format for daily notes in both periodic-notes and daily-notes plugins.": "You didn't set format for daily notes in both periodic-notes and daily-notes plugins."
 };
 //#endregion
@@ -25736,21 +25775,35 @@ var locale = {
 		year: "年",
 		month: "月",
 		"Basic Options": "基础选项",
+		"Basic Capture": "基础记录",
+		"Display and Behavior": "显示与行为",
+		"Storage and Files": "存储与文件",
+		Advanced: "高级",
+		Mobile: "移动端",
+		Sharing: "分享",
 		"User name in Memos": "在 Memos 中显示的用户名",
+		"This name appears in the myMemos header and shared memo images.": "该名称会显示在 myMemos 顶部和分享图片中。",
 		"Set your user name here. 'Memos 😏' By default": "在这里设置你喜欢的用户名。 默认为 'Memos 😏'",
 		"Insert after heading": "在指定标题后插入 Memo",
+		"New memos will be inserted below this heading in your daily note.": "新的 Memo 会写入日记中该标题下方。",
 		"You should set the same heading below if you want to insert and process memos below the same heading.": "你如果想要插入标题的同时显示对应标题下的 Memo，你必须保证当前设置与下方的解析设置是一致的。当为空时插入到文末",
 		"Process Memos below": "解析指定标题后的 Memo",
+		"Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.": "myMemos 只显示该标题下的 Memo。留空则解析整篇笔记。",
 		"Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.": "只有在设置的标题后的 Memo 才会被解析。当为空时解析全文的 Memo",
 		"Save Memo button label": "保存按钮上的文本",
+		"Text shown on the button that saves a memo.": "保存 Memo 按钮上显示的文字。",
 		"The text shown on the save Memo button in the UI. 'NOTEIT' by default.": "在保存按钮上展示的文本。默认为 'NOTEIT'",
 		"Focus on editor when open memos": "自动聚焦到 Memos 输入框",
+		"Automatically focus the memo editor when the myMemos view opens.": "打开 myMemos 视图时自动聚焦输入框。",
 		"Focus on editor when open memos. Focus by default.": "当打开 Memos 的时候自动聚焦到 Memos 输入框。默认开启",
 		"Open daily memos with open memos": "打开每日 Memo 的时候打开 Memos 界面",
+		"Open the daily memo context when opening the main myMemos view.": "打开主 myMemos 视图时同时打开每日 Memo 上下文。",
 		"Open daily memos with open memos. Open by default.": "打开每日 Memo 的时候打开 Memos 界面。默认开启",
 		"Open Memos when obsidian opens": "当开启 Obsidian 的时候自动打开 Memos",
+		"Open the myMemos view automatically after Obsidian starts.": "Obsidian 启动后自动打开 myMemos 视图。",
 		"When enable this, Memos will open when Obsidian opens. False by default.": "当开启该选项, Memos 会在 Obsidian 打开时自动打开。默认不开启。",
 		"Hide done tasks in Memo list": "在 memo 列表中隐藏已完成 memo",
+		"Hide completed task memos from the memo list.": "在 Memo 列表中隐藏已完成的任务 Memo。",
 		"Hide all done tasks in Memo list. Show done tasks by default.": "在 memo 列表中隐藏已完成 memo。默认不开启",
 		"Advanced Options": "进阶选项",
 		"UI language for date": "针对日期展示的语言界面",
@@ -25780,10 +25833,13 @@ var locale = {
 		Donate: "捐赠",
 		"If you like this plugin, consider donating to support continued development:": "如果你喜欢这个插件，而且也希望给我买鸡腿，那么可以考虑 Github 页面右边的 Sponsor~",
 		"File Name of Recycle Bin": "回收站的文件名",
+		"File name used to store deleted memos, without the .md extension.": "用于保存已删除 Memo 的文件名，不包含 .md 后缀。",
 		"Set the filename for recycle bin. 'delete' By default": "给回收站设置一个文件名。默认为'delete'",
 		"File Name of Query File": "检索文件的文件名",
+		"File name used to store memo queries, without the .md extension.": "用于保存 Memo 检索式的文件名，不包含 .md 后缀。",
 		"Set the filename for query file. 'query' By default": "设置存放检索式的文件的文件名。默认为'query'",
 		"Use Tags In Vault": "使用在库内的所有标签",
+		"Use all vault tags for suggestions instead of only tags found in memos.": "使用整个库中的标签作为建议，而不仅限于 Memo 中出现的标签。",
 		"Use tags in vault rather than only in Memos. False by default.": "使用在库内的而不是 Memos 内的标签。默认关闭",
 		"Don't support web image yet, please input image path in vault": "暂不支持网络图片，请使用本地图片",
 		"Ready to convert image into background": "正在将图片转换为背景图",
@@ -25880,6 +25936,7 @@ var locale = {
 		"Failed to fetch deleted memos: ": "无法获取已删除的 Memos ：",
 		"RESTORE SUCCEED": "成功恢复 Memo",
 		"Save Memo button icon": "保存按钮上的图标",
+		"Icon shown next to the save memo button label.": "显示在保存按钮文字旁边的图标。",
 		"The icon shown on the save Memo button in the UI.": "你可以设置保存按钮上的图标",
 		"Fetch Memos From Particular Notes": "从指定的文件中获取 Memos",
 		"You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. \"#memo\" by default": "你可以给笔记设置指定检索式来让 Memos 可以索引到它。默认为 \"#memo\" ",
@@ -25890,9 +25947,11 @@ var locale = {
 		"You didn't set folder for daily notes in both periodic-notes and daily-notes plugins.": "你在 Periodic Notes 插件和日记插件都没设置日记的所在文件夹",
 		"Please check your daily note plugin OR periodic notes plugin settings": "请检查你的日记插件和/或 Periodic Notes 插件的设置",
 		"Use Which Plugin's Default Configuration": "使用哪个插件的默认日记配置",
+		"Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.": "选择 myMemos 从日记插件还是 Periodic Notes 读取日记文件路径设置。",
 		"Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.": "Memos 采用指定插件的默认配置来获取 Memos。默认为日记插件。",
 		Daily: "日记插件",
 		"Always Show Leaf Sidebar on PC": "在 PC 上总是展示左侧栏",
+		"Keep the myMemos left sidebar visible on desktop even in narrow panes.": "在桌面端即使面板较窄，也保持 myMemos 左侧栏可见。",
 		"Show left sidebar on PC even when the leaf width is less than 875px. False by default.": "在 PC 上即使页面宽度小于 875px 时都展示左侧栏。默认为关闭",
 		"You didn't set format for daily notes in both periodic-notes and daily-notes plugins.": "你在 Periodic Notes 插件和日记插件都没设置日记的格式"
 	},
@@ -35660,59 +35719,35 @@ var MemosSettingTab = class extends obsidian.PluginSettingTab {
 		await this.plugin.loadSettings();
 		const { containerEl } = this;
 		this.containerEl.empty();
-		this.containerEl.createEl("h1", { text: t$1("Basic Options") });
-		new obsidian.Setting(containerEl).setName(t$1("User name in Memos")).setDesc(t$1("Set your user name here. 'Memos 😏' By default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.UserName).setValue(this.plugin.settings.UserName).onChange(async (value) => {
+		const addSection = (name) => {
+			this.containerEl.createEl("h1", { text: t$1(name) });
+		};
+		addSection("Basic Capture");
+		new obsidian.Setting(containerEl).setName(t$1("User name in Memos")).setDesc(t$1("This name appears in the myMemos header and shared memo images.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.UserName).setValue(this.plugin.settings.UserName).onChange(async (value) => {
 			this.plugin.settings.UserName = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Insert after heading")).setDesc(t$1("You should set the same heading below if you want to insert and process memos below the same heading.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.InsertAfter).setValue(this.plugin.settings.InsertAfter).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Insert after heading")).setDesc(t$1("New memos will be inserted below this heading in your daily note.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.InsertAfter).setValue(this.plugin.settings.InsertAfter).onChange(async (value) => {
 			this.plugin.settings.InsertAfter = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Process Memos below")).setDesc(t$1("Only entries below this string/section in your notes will be processed. If it does not exist no notes will be processed for that file.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ProcessEntriesBelow).setValue(this.plugin.settings.ProcessEntriesBelow).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Process Memos below")).setDesc(t$1("Only memo entries below this heading are shown in myMemos. Leave it empty to process the full note.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ProcessEntriesBelow).setValue(this.plugin.settings.ProcessEntriesBelow).onChange(async (value) => {
 			this.plugin.settings.ProcessEntriesBelow = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Save Memo button label")).setDesc(t$1("The text shown on the save Memo button in the UI. 'NOTEIT' by default.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.SaveMemoButtonLabel).setValue(this.plugin.settings.SaveMemoButtonLabel).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Default Memo Composition")).setDesc(t$1("Controls how a saved memo line is written. Use {TIME} for HH:mm and {CONTENT} for the memo text.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultMemoComposition).setValue(this.plugin.settings.DefaultMemoComposition).onChange(async (value) => {
+			this.plugin.settings.DefaultMemoComposition = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Save Memo button label")).setDesc(t$1("Text shown on the button that saves a memo.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.SaveMemoButtonLabel).setValue(this.plugin.settings.SaveMemoButtonLabel).onChange(async (value) => {
 			this.plugin.settings.SaveMemoButtonLabel = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Save Memo button icon")).setDesc(t$1("The icon shown on the save Memo button in the UI.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.SaveMemoButtonIcon).setValue(this.plugin.settings.SaveMemoButtonIcon).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Save Memo button icon")).setDesc(t$1("Icon shown next to the save memo button label.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.SaveMemoButtonIcon).setValue(this.plugin.settings.SaveMemoButtonIcon).onChange(async (value) => {
 			this.plugin.settings.SaveMemoButtonIcon = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Focus on editor when open memos")).setDesc(t$1("Focus on editor when open memos. Focus by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.FocusOnEditor).onChange(async (value) => {
-			this.plugin.settings.FocusOnEditor = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Open daily memos with open memos")).setDesc(t$1("Open daily memos with open memos. Open by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.OpenDailyMemosWithMemos).onChange(async (value) => {
-			this.plugin.settings.OpenDailyMemosWithMemos = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Open Memos when obsidian opens")).setDesc(t$1("When enable this, Memos will open when Obsidian opens. False by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.OpenMemosAutomatically).onChange(async (value) => {
-			this.plugin.settings.OpenMemosAutomatically = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Hide done tasks in Memo list")).setDesc(t$1("Hide all done tasks in Memo list. Show done tasks by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.HideDoneTasks).onChange(async (value) => {
-			this.plugin.settings.HideDoneTasks = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Show Tasks Label")).setDesc(t$1("Show tasks label near the time text. False by default")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowTaskLabel).onChange(async (value) => {
-			this.plugin.settings.ShowTaskLabel = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Use Tags In Vault")).setDesc(t$1("Use tags in vault rather than only in Memos. False by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.UseVaultTags).onChange(async (value) => {
-			this.plugin.settings.UseVaultTags = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Always Show Leaf Sidebar on PC")).setDesc(t$1("Show left sidebar on PC even when the leaf width is less than 875px. False by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowLeftSideBar).onChange(async (value) => {
-			this.plugin.settings.ShowLeftSideBar = value;
-			this.applySettingsUpdate();
-		}));
-		this.containerEl.createEl("h1", { text: t$1("Advanced Options") });
-		let dropdown;
-		new obsidian.Setting(containerEl).setName(t$1("Default prefix")).setDesc(t$1("Set the default prefix when create memo, 'List' by default.")).addDropdown(async (d) => {
-			dropdown = d;
+		new obsidian.Setting(containerEl).setName(t$1("Default prefix")).setDesc(t$1("Choose whether new memos are saved as list items or task items by default.")).addDropdown(async (dropdown) => {
 			dropdown.addOption("List", t$1("List"));
 			dropdown.addOption("Task", t$1("Task"));
 			dropdown.setValue(this.plugin.settings.DefaultPrefix).onChange(async (value) => {
@@ -35720,8 +35755,7 @@ var MemosSettingTab = class extends obsidian.PluginSettingTab {
 				this.applySettingsUpdate();
 			});
 		});
-		new obsidian.Setting(containerEl).setName(t$1("Default insert date format")).setDesc(t$1("Set the default date format when insert date by @, 'Tasks' by default.")).addDropdown(async (d) => {
-			dropdown = d;
+		new obsidian.Setting(containerEl).setName(t$1("Default insert date format")).setDesc(t$1("Choose the date link format inserted when using @ in the memo editor.")).addDropdown(async (dropdown) => {
 			dropdown.addOption("Tasks", "Tasks");
 			dropdown.addOption("Dataview", "Dataview");
 			dropdown.setValue(this.plugin.settings.InsertDateFormat).onChange(async (value) => {
@@ -35729,66 +35763,55 @@ var MemosSettingTab = class extends obsidian.PluginSettingTab {
 				this.applySettingsUpdate();
 			});
 		});
-		new obsidian.Setting(containerEl).setName(t$1("Show Time When Copy Results")).setDesc(t$1("Show time when you copy results, like 12:00. Copy time by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowTime).onChange(async (value) => {
+		addSection("Display and Behavior");
+		new obsidian.Setting(containerEl).setName(t$1("Focus on editor when open memos")).setDesc(t$1("Automatically focus the memo editor when the myMemos view opens.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.FocusOnEditor).onChange(async (value) => {
+			this.plugin.settings.FocusOnEditor = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Open Memos when obsidian opens")).setDesc(t$1("Open the myMemos view automatically after Obsidian starts.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.OpenMemosAutomatically).onChange(async (value) => {
+			this.plugin.settings.OpenMemosAutomatically = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Open daily memos with open memos")).setDesc(t$1("Open the daily memo context when opening the main myMemos view.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.OpenDailyMemosWithMemos).onChange(async (value) => {
+			this.plugin.settings.OpenDailyMemosWithMemos = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Show Time When Copy Results")).setDesc(t$1("Include memo times when copying memo results.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowTime).onChange(async (value) => {
 			this.plugin.settings.ShowTime = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Show Date When Copy Results")).setDesc(t$1("Show date when you copy results, like [[2022-01-01]]. Copy date by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowDate).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Show Date When Copy Results")).setDesc(t$1("Include daily note dates when copying memo results.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowDate).onChange(async (value) => {
 			this.plugin.settings.ShowDate = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Add Blank Line Between Different Date")).setDesc(t$1("Add blank line when copy result with date. No blank line by default.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.AddBlankLineWhenDate).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Add Blank Line Between Different Date")).setDesc(t$1("Add a blank line between different dates when copied results include dates.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.AddBlankLineWhenDate).onChange(async (value) => {
 			this.plugin.settings.AddBlankLineWhenDate = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("File Name of Recycle Bin")).setDesc(t$1("Set the filename for recycle bin. 'delete' By default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DeleteFileName).setValue(this.plugin.settings.DeleteFileName).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Hide done tasks in Memo list")).setDesc(t$1("Hide completed task memos from the memo list.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.HideDoneTasks).onChange(async (value) => {
+			this.plugin.settings.HideDoneTasks = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Show Tasks Label")).setDesc(t$1("Show a task label next to memo time text for task memos.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowTaskLabel).onChange(async (value) => {
+			this.plugin.settings.ShowTaskLabel = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Always Show Leaf Sidebar on PC")).setDesc(t$1("Keep the myMemos left sidebar visible on desktop even in narrow panes.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowLeftSideBar).onChange(async (value) => {
+			this.plugin.settings.ShowLeftSideBar = value;
+			this.applySettingsUpdate();
+		}));
+		addSection("Storage and Files");
+		new obsidian.Setting(containerEl).setName(t$1("File Name of Recycle Bin")).setDesc(t$1("File name used to store deleted memos, without the .md extension.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DeleteFileName).setValue(this.plugin.settings.DeleteFileName).onChange(async (value) => {
 			await this.changeFileName(this.plugin.settings.DeleteFileName, value);
 			this.plugin.settings.DeleteFileName = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("File Name of Query File")).setDesc(t$1("Set the filename for query file. 'query' By default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.QueryFileName).setValue(this.plugin.settings.QueryFileName).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("File Name of Query File")).setDesc(t$1("File name used to store memo queries, without the .md extension.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.QueryFileName).setValue(this.plugin.settings.QueryFileName).onChange(async (value) => {
 			await this.changeFileName(this.plugin.settings.QueryFileName, value);
 			this.plugin.settings.QueryFileName = value;
 			this.applySettingsUpdate();
 		}));
-		this.containerEl.createEl("h1", { text: t$1("Mobile Options") });
-		new obsidian.Setting(containerEl).setName(t$1("Default editor position on mobile")).setDesc(t$1("Set the default editor position on Mobile, 'Top' by default.")).addDropdown(async (d) => {
-			dropdown = d;
-			dropdown.addOption("Top", t$1("Top"));
-			dropdown.addOption("Bottom", t$1("Bottom"));
-			dropdown.setValue(this.plugin.settings.DefaultEditorLocation).onChange(async (value) => {
-				this.plugin.settings.DefaultEditorLocation = value;
-				this.applySettingsUpdate();
-			});
-		});
-		new obsidian.Setting(containerEl).setName(t$1("Use button to show editor on mobile")).setDesc(t$1("Set a float button to call editor on mobile. Only when editor located at the bottom works.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.UseButtonToShowEditor).onChange(async (value) => {
-			this.plugin.settings.UseButtonToShowEditor = value;
-			this.applySettingsUpdate();
-		}));
-		this.containerEl.createEl("h1", { text: t$1("Share Options") });
-		new obsidian.Setting(containerEl).setName(t$1("Share Memos Image Footer Start")).setDesc(t$1("Set anything you want here, use {MemosNum} to display Number of memos, {UsedDay} for days. '{MemosNum} Memos {UsedDay} Days' By default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ShareFooterStart).setValue(this.plugin.settings.ShareFooterStart).onChange(async (value) => {
-			this.plugin.settings.ShareFooterStart = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Share Memos Image Footer End")).setDesc(t$1("Set anything you want here, use {UserName} as your username. '✍️ By {UserName}' By default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ShareFooterEnd).setValue(this.plugin.settings.ShareFooterEnd).onChange(async (value) => {
-			this.plugin.settings.ShareFooterEnd = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Background Image in Light Theme")).setDesc(t$1("Set background image in light theme. Set something like \"Daily/one.png\"")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultLightBackgroundImage).setValue(this.plugin.settings.DefaultLightBackgroundImage).onChange(async (value) => {
-			this.plugin.settings.DefaultLightBackgroundImage = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Background Image in Dark Theme")).setDesc(t$1("Set background image in dark theme. Set something like \"Daily/one.png\"")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultDarkBackgroundImage).setValue(this.plugin.settings.DefaultDarkBackgroundImage).onChange(async (value) => {
-			this.plugin.settings.DefaultDarkBackgroundImage = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Save Shared Image To Folder For Mobile")).setDesc(t$1("Save image to folder for mobile. False by Default")).addToggle((toggle) => toggle.setValue(this.plugin.settings.AutoSaveWhenOnMobile).onChange(async (value) => {
-			this.plugin.settings.AutoSaveWhenOnMobile = value;
-			this.applySettingsUpdate();
-		}));
-		this.containerEl.createEl("h1", { text: t$1("Experimental Options") });
-		new obsidian.Setting(containerEl).setName(t$1("Use Which Plugin's Default Configuration")).setDesc(t$1("Memos use the plugin's default configuration to fetch memos from daily, 'Daily' by default.")).addDropdown(async (d) => {
-			dropdown = d;
+		new obsidian.Setting(containerEl).setName(t$1("Use Which Plugin's Default Configuration")).setDesc(t$1("Choose whether myMemos reads Daily Notes or Periodic Notes settings for daily file paths.")).addDropdown(async (dropdown) => {
 			dropdown.addOption("Daily", t$1("Daily"));
 			dropdown.addOption("Periodic", "Periodic");
 			dropdown.setValue(this.plugin.settings.UseDailyOrPeriodic).onChange(async (value) => {
@@ -35796,35 +35819,66 @@ var MemosSettingTab = class extends obsidian.PluginSettingTab {
 				this.applySettingsUpdate();
 			});
 		});
-		new obsidian.Setting(containerEl).setName(t$1("Default Memo Composition")).setDesc(t$1("Set default memo composition, you should use {TIME} as \"HH:mm\" and {CONTENT} as content. \"{TIME} {CONTENT}\" by default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultMemoComposition).setValue(this.plugin.settings.DefaultMemoComposition).onChange(async (value) => {
-			this.plugin.settings.DefaultMemoComposition = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Allow Comments On Memos")).setDesc(t$1("You can comment on memos. False by default")).addToggle((toggle) => toggle.setValue(this.plugin.settings.CommentOnMemos).onChange(async (value) => {
-			this.plugin.settings.CommentOnMemos = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Always Show Memo Comments")).setDesc(t$1("Always show memo comments on memos. False by default")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowCommentOnMemos).onChange(async (value) => {
-			this.plugin.settings.ShowCommentOnMemos = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Comments In Original DailyNotes/Notes")).setDesc(t$1("You should install Dataview Plugin ver 0.5.9 or later to use this feature.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.CommentsInOriginalNotes).onChange(async (value) => {
-			this.plugin.settings.CommentsInOriginalNotes = value;
-			this.applySettingsUpdate();
-		}));
-		new obsidian.Setting(containerEl).setName(t$1("Allow Memos to Fetch Memo from Notes")).setDesc(t$1("Use Memos to manage all memos in your notes, not only in daily notes. False by default")).addToggle((toggle) => toggle.setValue(this.plugin.settings.FetchMemosFromNote).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Allow Memos to Fetch Memo from Notes")).setDesc(t$1("Also collect memos from normal notes that match the fetch query.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.FetchMemosFromNote).onChange(async (value) => {
 			this.plugin.settings.FetchMemosFromNote = value;
 			this.applySettingsUpdate();
 		}));
-		new obsidian.Setting(containerEl).setName(t$1("Fetch Memos From Particular Notes")).setDesc(t$1("You can set any Dataview Query for memos to fetch it. All memos in those notes will show on list. \"#memo\" by default")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.FetchMemosMark).setValue(this.plugin.settings.FetchMemosMark).onChange(async (value) => {
+		new obsidian.Setting(containerEl).setName(t$1("Fetch Memos From Particular Notes")).setDesc(t$1("Dataview query used to find non-daily notes whose memo entries should appear in myMemos.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.FetchMemosMark).setValue(this.plugin.settings.FetchMemosMark).onChange(async (value) => {
 			this.plugin.settings.FetchMemosMark = value;
 			if (value === "") this.plugin.settings.FetchMemosMark = DEFAULT_SETTINGS.FetchMemosMark;
 			this.applySettingsUpdate();
 		}));
-		this.containerEl.createEl("h1", { text: t$1("Say Thank You") });
-		new obsidian.Setting(containerEl).setName(t$1("Donate")).setDesc(t$1("If you like this plugin, consider donating to support continued development:")).addButton((bt) => {
-			bt.buttonEl.outerHTML = `<a href="https://www.buymeacoffee.com/boninall"><img src="https://img.buymeacoffee.com/button-api/?text=Buy me a coffee&emoji=&slug=boninall&button_colour=6495ED&font_colour=ffffff&font_family=Inter&outline_colour=000000&coffee_colour=FFDD00"></a>`;
+		addSection("Advanced");
+		new obsidian.Setting(containerEl).setName(t$1("Use Tags In Vault")).setDesc(t$1("Use all vault tags for suggestions instead of only tags found in memos.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.UseVaultTags).onChange(async (value) => {
+			this.plugin.settings.UseVaultTags = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Allow Comments On Memos")).setDesc(t$1("Enable comment actions on memo cards.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.CommentOnMemos).onChange(async (value) => {
+			this.plugin.settings.CommentOnMemos = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Always Show Memo Comments")).setDesc(t$1("Show memo comments directly on memo cards instead of hiding them behind the comment action.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.ShowCommentOnMemos).onChange(async (value) => {
+			this.plugin.settings.ShowCommentOnMemos = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Comments In Original DailyNotes/Notes")).setDesc(t$1("Store comments in the original daily note or source note. Requires Dataview 0.5.9 or later.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.CommentsInOriginalNotes).onChange(async (value) => {
+			this.plugin.settings.CommentsInOriginalNotes = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Background Image in Light Theme")).setDesc(t$1("Vault path for the shared-image background used in light theme.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultLightBackgroundImage).setValue(this.plugin.settings.DefaultLightBackgroundImage).onChange(async (value) => {
+			this.plugin.settings.DefaultLightBackgroundImage = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Background Image in Dark Theme")).setDesc(t$1("Vault path for the shared-image background used in dark theme.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.DefaultDarkBackgroundImage).setValue(this.plugin.settings.DefaultDarkBackgroundImage).onChange(async (value) => {
+			this.plugin.settings.DefaultDarkBackgroundImage = value;
+			this.applySettingsUpdate();
+		}));
+		addSection("Mobile");
+		new obsidian.Setting(containerEl).setName(t$1("Default editor position on mobile")).setDesc(t$1("Choose whether the memo editor appears at the top or bottom on mobile.")).addDropdown(async (dropdown) => {
+			dropdown.addOption("Top", t$1("Top"));
+			dropdown.addOption("Bottom", t$1("Bottom"));
+			dropdown.setValue(this.plugin.settings.DefaultEditorLocation).onChange(async (value) => {
+				this.plugin.settings.DefaultEditorLocation = value;
+				this.applySettingsUpdate();
+			});
 		});
+		new obsidian.Setting(containerEl).setName(t$1("Use button to show editor on mobile")).setDesc(t$1("Show a floating button to open the editor when the mobile editor is placed at the bottom.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.UseButtonToShowEditor).onChange(async (value) => {
+			this.plugin.settings.UseButtonToShowEditor = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Save Shared Image To Folder For Mobile")).setDesc(t$1("Save generated shared memo images to a vault folder on mobile.")).addToggle((toggle) => toggle.setValue(this.plugin.settings.AutoSaveWhenOnMobile).onChange(async (value) => {
+			this.plugin.settings.AutoSaveWhenOnMobile = value;
+			this.applySettingsUpdate();
+		}));
+		addSection("Sharing");
+		new obsidian.Setting(containerEl).setName(t$1("Share Memos Image Footer Start")).setDesc(t$1("Left footer template for shared memo images. Supports {MemosNum} and {UsedDay}.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ShareFooterStart).setValue(this.plugin.settings.ShareFooterStart).onChange(async (value) => {
+			this.plugin.settings.ShareFooterStart = value;
+			this.applySettingsUpdate();
+		}));
+		new obsidian.Setting(containerEl).setName(t$1("Share Memos Image Footer End")).setDesc(t$1("Right footer template for shared memo images. Supports {UserName}.")).addText((text) => text.setPlaceholder(DEFAULT_SETTINGS.ShareFooterEnd).setValue(this.plugin.settings.ShareFooterEnd).onChange(async (value) => {
+			this.plugin.settings.ShareFooterEnd = value;
+			this.applySettingsUpdate();
+		}));
 	}
 };
 //#endregion

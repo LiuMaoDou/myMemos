@@ -30,6 +30,8 @@
 
 - Settings panel changed in Obsidian 1.13.x.
 - Community plugins should prepare clearer setting names and descriptions.
+- The myMemos settings tab is grouped into Basic Capture, Display and
+  Behavior, Storage and Files, Advanced, Mobile, and Sharing sections.
 - CodeMirror upgraded in Obsidian 1.13.x; this plugin does not directly extend
   CodeMirror in MVP.
 
@@ -49,3 +51,12 @@ Status: not clean yet. The current source still has legacy TypeScript issues,
 including Dataview type drift, asset module declarations, nullable values,
 global `app` references, and older Moment typing assumptions. These are tracked
 as follow-up hardening work and are not required for the current Vite build.
+
+## Manual Obsidian Verification
+
+Pending local UI verification:
+
+- Open Settings -> myMemos.
+- Change User name to `myMemos Test`.
+- Close and reopen Settings.
+- Confirm the value persists and plugin `data.json` is updated.
