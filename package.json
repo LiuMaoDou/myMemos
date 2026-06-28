@@ -13,6 +13,8 @@
     "format": "npm run prettier:fix && npm run lint:fix",
     "build:nolint": "NODE_ENV=production rollup -c",
     "build": "vite build",
+    "typecheck": "tsc --noEmit",
+    "deploy:test-vault": "node scripts/deploy-test-vault.mjs",
     "test": "jest",
     "test:watch": "yarn test -- --watch"
   },
